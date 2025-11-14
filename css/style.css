@@ -1,0 +1,558 @@
+/* ================== VARIABLES & BASE ================== */
+:root{
+  --ink:#002f5f;
+  --sea:#00C3F3;
+  --coral:#f472b6;
+  --sand:#f59e0b;
+}
+
+@font-face{
+  font-family:'Pretendard';
+  src:url('https://cdn.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Thin.woff') format('woff');
+  font-weight:100;
+  font-display:swap;
+
+
+
+
+}
+
+body{ font-family:'Pretendard',sans-serif; }
+.montserrat{ font-family:'Montserrat',sans-serif; }
+a{
+  text-decoration: none;
+  color: inherit;
+}
+img{
+  max-width: 100%;
+  vertical-align: top;
+}
+
+.head { position: absolute; top:0; z-index: 100; width: 100%; background-color: rgba(256, 256, 256, .5); }
+.head .navbar>.container { display: block;}
+
+.main1 { height: 480px; overflow: hidden; position: relative;}
+.main1 .container { position: relative; }
+.main_vod { width: 100%; position: absolute;}
+.main1 h1 { position: absolute; right:0; top:180px; color: #fff; }
+.list-inline{
+  margin-bottom: 0;
+}
+.navbar-expand-lg .navbar-nav {
+   gap: 24px;
+}
+.navbar-expand-lg .navbar-nav .nav-link{
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* 물결 */
+.main2 {position: relative;  padding: 240px 0 120px 0; z-index: 1;}
+.main2 .container{
+    position: relative;
+    z-index: 2;
+}
+
+.bg-top {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: -37px;
+    left: 0;
+    background-image: url(../img/wave_background.png);
+    background-repeat: repeat-x; 
+    background-size: auto 100%;
+}
+.bg-bottom {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    bottom: -37px;
+    left: 0;
+    background-image: url(../img/wave_background.png);
+    background-repeat: repeat-x; 
+    background-size: auto 100%;
+}
+
+/* 제목: h3, 가운데 정렬, 사이즈 조절 */
+.main2-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 48px;          /* 필요하면 조절 */
+  font-weight: 700;
+  text-align: center;        /* 가운데 정렬 */
+  color: #0b132b;
+  margin: 0 0 48px;
+}
+
+/* 메뉴 (전체 래퍼) */
+.menu {
+  display: flex;             /* 요청: display flex */
+  justify-content: center;   /* 요청: center */
+  gap: 74px;                 /* 요청: gap 74px */
+  flex-direction: column;    /* 리스트 + 인디케이터 수직 정렬 */
+  align-items: center;
+}
+
+/* 메뉴 리스트 */
+.menu-list {
+  display: flex;                     /* 요청 */
+  justify-content: space-between;    /* 요청 */
+  align-items: center;               /* 요청 */
+  width: 100%;
+  max-width: 1140px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 0; /* space-between이므로 gap은 0 */
+}
+
+/* 메뉴 아이템 */
+.menu-item {
+  display: flex;               
+  flex-direction: column;     
+  gap: 24px;                   
+  width: 360px;                
+  padding: 0 20px;             
+  text-align: center;
+}
+
+/* 메뉴 아이템 이미지 */
+.menu-item img {
+  max-width: 320px;            
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* 메뉴 이름 (영문 b + br + 한글) */
+.menu-name {
+  font-family: 'Pretendard', sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  color: #333;
+  margin: 0;
+}
+.menu-name b {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #000;
+}
+
+/* 메뉴 인디케이터 래퍼 */
+.menu-indicator {
+  display: flex;         
+  gap: 12px;             
+  align-items: center;
+  justify-content: center;
+}
+
+/* 인디케이터 점 */
+.dot {
+  width: 12px;           
+  height: 12px;          
+  border-radius: 24px;   
+  background: #bdbdbd;
+}
+.dot.is-active { background: #4b4b4b; }
+
+
+.main3 {
+  position: relative;
+  width: 100%;
+  background-image: url('../img/wave.jpg'); 
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 200px 0; 
+}
+.main3 .align-items-center .col-lg-7{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* 산호 이미지 */
+.brand-coral {
+  width: 500px;   /* 실제 비율에 맞게 */
+  height: 461px;
+  display: block;
+  margin: 0 auto;
+}
+
+/* 제목 */
+.brand-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 550;
+  font-size: 32px;
+  line-height: 1.4;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+/* 본문 */
+.brand-body {
+  color: #3D3D3D;
+  font-family: 'Pretendard', sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 33px; /* 150% */
+  letter-spacing: -1.1px;
+  backdrop-filter: blur(1px);
+  border-radius: 8px;
+  padding: 24px 0;
+  margin-bottom: 20px;
+}
+
+/* 버튼 */
+.brand-btn {
+  display: inline-block;
+  background-color: #08B8D7;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 24px;
+  padding: 8px 20px;
+  text-decoration: none;
+  align-self: center;
+}
+.brand-btn:hover {
+  filter: brightness(0.95);
+}
+
+/* ===== main4 : 빠른예약 ===== */
+.main4{
+  min-height: 100vh;
+  background:#00C3F3;           /* 배경 컬러 */
+}
+.main4 .container{
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 220px 20px;
+}
+
+/* 타이틀 */
+.booking-title{
+  text-align:center;
+  font-weight:700;              /* Bold */
+  font-size:50px;               /* : 빠른예약 h1 볼드 */
+  color:#ffffff;
+  margin: 0 0 60px;
+}
+
+/* 카드 리스트 */
+.booking-cards{
+  display:flex;                 /* : display flex */
+  justify-content:center;       /* : center */
+  gap:32px;                     /* : gap 32px */
+  flex-wrap:wrap;
+}
+
+/* 단일 카드 */
+.booking-card{
+  width:320px;                  /* : 카드 크기 320 */
+  background:#fff;
+  border-radius:16px;
+  overflow:hidden;
+  box-shadow:0 16px 30px rgba(0,0,0,.15);
+  display:flex;
+  flex-direction:column;
+}
+
+/* 카드 이미지 */
+.booking-img{
+  width:320px;                  /*: 320 */
+  height:292px;                 /*: 292 */
+  object-fit:cover;
+  display:block;
+}
+
+/* 텍스트 영역 */
+.booking-body{
+  height: 100%;
+  padding:15px;                 /*: padding 15px */
+  display:flex;                 /*: display flex */
+  flex-direction:column;
+  justify-content: space-between;
+  gap:12px;                     /* 내용 간격 */
+}
+
+/* 이름(제목) */
+.booking-name{
+  font-size:23px;               
+  font-weight:700;              /* Bold */
+  line-height:25px;             
+  padding-bottom:12px;          
+  margin:0;
+  color:#000;
+}
+
+/* 본문 텍스트: 첫 줄만 굵게/15px, 나머지 13px */
+.booking-text{
+  margin:0;
+  color:#373737;
+  font-size:13px;               /* 나머지 13px */
+  letter-spacing:-0.2px;
+}
+.booking-text b{
+  display:inline-block;
+  font-size:15px;               /* : 첫 부분 15px bold */
+  font-weight:700;
+  margin-bottom:2px;
+}
+
+/* 예약 버튼: 오른쪽 정렬 */
+.reserve-btn{
+  align-self:flex-end;          /* : 오른쪽 정렬 */
+  background:#f59e0b;           /* sand */
+  color:#111;
+  font-weight:700;
+  font-size:14px;
+  padding:8px 16px;
+  border-radius:20px;
+  text-decoration:none;
+}
+.reserve-btn:hover{ filter:brightness(.95); }
+
+/* 인디케이터 */
+.booking-dots{
+  display:flex;                 
+  gap:12px;                     
+  justify-content:center;
+  margin-top:48px;
+}
+.booking-dot{
+  width:12px;                   
+  height:12px;                  
+  border-radius:24px;           
+  background:#bdbdbd;
+}
+.booking-dot.is-active{ background:#0a93d0; }
+
+/* ===== main5: Promo Hero ===== */
+.main5.promo-hero{
+  height: 1510px;                                    /* 요청: height 1510px */
+  padding: 280px 0;                                  /* 상하 간격 280px */
+  background: url("../img/water.png") center/cover no-repeat; 
+}
+
+/* 섹션 내부 배치: 타이틀 아래에 비디오, 간격 50px */
+.promo-wrap{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap: 50px;                                         /* 타이틀-비디오 간격 50px */
+}
+
+/* 로고 + 타이틀 묶음 */
+.promo-head{
+  display:flex;
+  align-items:flex-end;                               /* 아래 정렬 */
+  gap: 62px;                                          /* 요청: gap 62px */
+}
+
+/* 로고 크기는 원하는 높이로 조정 가능 */
+.promo-logo{
+  height: 120px;
+  width: auto;
+}
+
+/* 타이틀 라인 공통 */
+.promo-title{ line-height: 1.25; }
+.promo-line{ margin:0; color: #002F5F; }
+
+/* 첫 줄: Montserrat Light 42px, letter-spacing -1% = -0.42px */
+.promo-line-light{
+  font-weight:300;
+  font-size:42px;
+  letter-spacing:-0.42px;                             /* -1% of 42px */
+}
+
+/* 둘째 줄: Montserrat Bold 48px, letter-spacing -1% = -0.48px */
+.promo-line-bold{
+  font-weight:700;
+  font-size:48px;
+  letter-spacing:-0.48px;                             /* -1% of 48px */
+}
+
+/* 비디오 박스 */
+.promo-video{
+  width: 1200px;
+  height: 600px;
+}
+.promo-video video{
+  display:block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 16px 40px rgba(0,0,0,.25);
+  cursor: pointer;                                    /* 클릭해서 재생/일시정지 */
+  background:#000;
+}
+
+/* (선택) 반응형 축소 */
+@media (max-width: 1280px){
+  .promo-video video{ width:100%; height:auto; }
+  .promo-head{ flex-direction:column; align-items:center; gap:24px; }
+  .promo-logo{ height:100px; }
+  .promo-line-light{ font-size:36px; letter-spacing:-0.36px; }
+  .promo-line-bold{ font-size:42px; letter-spacing:-0.42px; }
+}
+
+/* ===== 문의하기 (main6) ===== */
+.contact{
+  background:#fff;
+  padding: 178px 0;                     /* 위아래 여백 280px */
+  text-align:center;
+}
+
+.contact-wrap{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap: 28px;                            /* 요소 간 기본 간격(타이틀-복사-버튼) */
+}
+
+/* 타이틀: Montserrat Bold 50px */
+.contact-title{
+  font-weight:700;
+  font-size:50px;
+  color:#111;
+  margin:0;
+}
+
+/* 본문 카피: Montserrat 24px, letter-spacing -3% = -0.72px */
+.contact-copy{
+  font-weight:400;
+  font-size:22px;
+  letter-spacing:-0.72px;               /* -3% of 24px */
+  color:#333;
+  line-height:1.6;
+}
+.contact-copy p{ margin:0; }
+.contact-copy p + p{ margin-top:10px; }
+
+/* 공용 버튼 베이스 (참고 스타일 반영) */
+.brand-btn{
+  display:inline-block;
+  font-size:14px;
+  font-weight:700;
+  border-radius:24px;
+  padding:8px 20px;
+  text-decoration:none;
+  align-self:center;
+  transition:filter .2s ease;
+}
+.brand-btn:hover{ filter:brightness(.95); }
+
+/* 메인 버튼: 블랙 */
+.btn-dark{
+  background:#111;
+  color:#fff;
+}
+
+/* 하단 '지원' 라인 */
+.contact-support{
+  display:flex;
+  align-items:center;
+  gap:62px;                             /* 텍스트와 버튼 그룹 사이 간격 62px */
+  margin-top:18px;
+}
+
+/* 칩 버튼 그룹 */
+.support-actions{
+  display:flex;
+  gap:12px;                             /* 칩 간 간격 12px */
+}
+
+/* 칩 버튼: 화이트 + 얇은 그레이 보더, 다크 텍스트 */
+.btn-chip{
+  background:#fff;
+  color:#3d3d3d;
+  border:1px solid #d9d9d9;
+  padding:6px 16px;
+}
+
+/* '지원' 라벨 */
+.support-label{
+  font-size:14px;
+  color:#1d1d1d;
+}
+
+/* ===== Footer ===== */
+.footer{
+  color:#fff;
+  padding-top:227px;             
+  position:relative;
+  background: url(../img/footer_wave.png) no-repeat;
+  background-size: cover 100%;
+}
+.footer-contents{
+  background-color: #333;
+  padding-bottom: 32px;
+}
+
+/* 3열 그리드 */
+.footer-grid{
+  padding-top: 40px;
+  display:grid;
+  grid-template-columns: 1fr 1.2fr 1.4fr;   /* 로고 / 연락 / 링크 */
+  gap: 56px;
+  align-items:start;
+}
+
+/* 로고 블록 */
+.footer-brand img{
+  width:217px; height:auto;        /* 217 × 251 기준 */
+  display:block;
+}
+
+/* 타이포 규칙 */
+.footer-head{                      
+  font-weight:600;              
+  font-size:26px;
+  margin:0 0 8px;
+}
+.footer-item{                      
+  font-weight:500;                 /* Medium */
+  font-size:24px;
+  margin:0;
+}
+.mt-16{ margin-top:16px; }         /* 항목 간격 16px */
+
+.footer-links{
+  display:flex;
+  gap:64px;                        /* 두 컬럼 사이 적당한 간격 */
+}
+.footer-list{
+  list-style:none;
+  padding:0; margin:8px 0 0;
+  display:flex; flex-direction:column; gap:16px; /* 항목 간격 16px */
+}
+
+/* 링크 컬러/호버 */
+.footer a{ color:#fff; text-decoration:none; }
+.footer a:hover{ opacity:.85; }
+
+/* 카피라이트 */
+.footer-copy{
+  margin-top:34px;
+  text-align:right;
+}
+.footer-copy small{
+  font-weight:400;                 /* Regular */
+  font-size:14px;
+  color:#dcdcdc;
+}
+
+
+
+
+
+
+
+
+
+

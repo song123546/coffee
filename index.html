@@ -1,16 +1,337 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./css/bootstrap.min.css">
-    <script src="./js/bootstrap.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>珊瑚珈琲 | Sango Coffee</title>
+
+  <!-- Bootstrap -->
+  <link href="./css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
     integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
     crossorigin="anonymous"></script>
-    <title>Document</title>
+  <script defer src="./js/bootstrap.min.js"></script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
+<div class="wrap">
+  <header class="head">
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <div class="row">
+          <div class="col-4">
+            <a class="navbar-brand" href="#">
+            <img src="./img/logo_1.svg" alt="로고">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"
+              aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+          </div>
+          <div class="col-8">
+            <div class="gnb text-end">
+              <ul class="list-inline">
+                <li class="list-inline-item">
+                  <a href="#"><i class="fa-solid fa-magnifying-glass fa-2xs" style="color: #535353;"></i></a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#"><i class="fa-solid fa-cart-shopping fa-2xs" style="color: #535353;"></i></a>
+                </li>
+                <li class="list-inline-item">
+                  <a href="#">로그인</a>
+                </li>
+              </ul>
+            </div>
+            <div class="collapse navbar-collapse float-end" id="nav">
+          
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item dropdown">
+                  <a class="nav-link" href="#" role="button" 
+                    aria-expanded="false">체험&클래스</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link" href="#" role="button" 
+                    aria-expanded="false">카페</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link" href="#" role="button" 
+                    aria-expanded="false">브랜드</a>
+                </li>
+                <li class="nav-item dropdown">
+                  <a class="nav-link" href="#" role="button" 
+                    aria-expanded="false">굿즈</a>
+                </li>
+             
+              </ul>
+            </div>
+          </div>
+        </div>
+        
+        
+      </div>
+    </nav>
+
+
+
     
+  </header>
+  <article class="content">
+    <section class="main1">
+   <video class="main_vod" autoplay muted loop playsinline>
+  <source src="./img/main.mp4" type="video/mp4">
+</video>
+      <div class="container">
+        <h1 class="montserrat">
+        A Cup of Calm, <br>A Wave of Joy
+        </h1>
+      </div>
+      </section>
+    <section class="main2" id="coffee">
+      <div class="bg-top"></div>
+  <div class="container">
+    <!-- 제목 -->
+    <h3 class="main2-title">Seasonal Drinks</h3>
+
+    <!-- 메뉴  -->
+    <div class="menu">
+
+      <!-- 메뉴 리스트 -->
+      <ul class="menu-list">
+        <!-- 메뉴 아이템 1 -->
+        <li class="menu-item">
+          <img src="./img/coffee1.png" alt="Sunset Coral Ade">
+          <p class="menu-name">
+            <b>Sunset Coral Ade</b><br>
+            산호빛 석양 에이드
+          </p>
+        </li>
+
+        <!-- 메뉴 아이템 2 -->
+        <li class="menu-item">
+          <img src="./img/coffee2.png" alt="Blue Lagoon Frappe">
+          <p class="menu-name">
+            <b>Blue Lagoon Frappe</b><br>
+            블루 라군 프라페
+          </p>
+        </li>
+
+        <!-- 메뉴 아이템 3 -->
+        <li class="menu-item">
+          <img src="./img/coffee3.png" alt="Tropical Reef Smoothie">
+          <p class="menu-name">
+            <b>Tropical Reef Smoothie</b><br>
+            열대 산호초 스무디
+          </p>
+        </li>
+      </ul>
+
+      <!-- 메뉴 인디케이터 -->
+      <div class="menu-indicator">
+        <span class="dot"></span>
+        <span class="dot is-active"></span>
+        <span class="dot"></span>
+      </div>
+
+    </div>
+  </div>
+        <div class="bg-bottom"></div>
+</section>
+  <section class="main3">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <div class="col-lg-5 text-center">
+        <img src="./img/coral.png" alt="산호 이미지" class="brand-coral">
+      </div>
+
+      <div class="col-lg-7">
+        <h4 class="brand-title montserrat">
+          珊瑚珈琲,<br>
+          바다와 커피가 만나는 특별한 공간
+        </h4>
+
+        <p class="brand-body">
+          珊瑚珈琲는 단순히 음료를 제공하는 카페를 넘어, 바다를 지키고자 하는 작은 실천을 이어가는 공간입니다.
+          메뉴에 사용하는 재료와 굿즈는 친환경적 가치를 담아 제작되며, 방문객이 즐기는 한 잔의 커피가 곧 지속 가능한 바다와 산호초 보호로 연결됩니다.
+          또한 珊瑚珈琲는 누구나 편안히 머물며 휴식할 수 있는 문화적 교류의 장을 지향합니다.
+          카페에서 열리는 서핑·스노클링 체험과 다양한 이벤트는 고객에게 단순한 여가를 넘어 바다와 교감하는 특별한 경험을 선사합니다.
+          저희는 앞으로도 바다와 함께 살아 숨 쉬는 카페로서, 자연·사람·문화가 어우러진 지속 가능한 브랜드로 성장해 나가고자 합니다.
+        </p>
+
+        <a href="#" class="brand-btn">더보기</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- 빠른예약 / main4 -->
+<section class="main4" id="booking">
+  <div class="container">
+    <h1 class="booking-title montserrat">빠른예약</h1>
+
+    <!-- 카드 리스트 -->
+    <div class="booking-cards">
+      <!-- Card 1 -->
+      <article class="booking-card">
+        <img class="booking-img" src="./img/booking1.jpg" alt="서핑">
+        <div class="booking-body">
+<div class="text-area">
+            <h3 class="booking-name montserrat"><b>서핑</b> (Surfing)</h3>
+          <p class="booking-text">
+            <b>파도 위를 달리는 짜릿한 체험</b><br>
+            초보자도 즐길 수 있는 안전한 입문 강습,<br>
+            본격적인 파도 타기까지.
+          </p>
+</div>
+          <a href="#!" class="reserve-btn">지금 예약</a>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="booking-card">
+        <img class="booking-img" src="./img/booking2.jpg" alt="스노클링">
+        <div class="booking-body">
+<div class="text-area">
+            <h3 class="booking-name montserrat"><b>스노클링</b> (snorkeling)</h3>
+          <p class="booking-text">
+            <b>산호초와 물고기를 가까이서 보는 즐거움</b><br>
+            맑고 투명한 바다 속을 헤엄쳐 경험하세요.
+          </p>
+</div>
+          <a href="#!" class="reserve-btn">지금 예약</a>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="booking-card">
+        <img class="booking-img" src="./img/booking3.jpg" alt="비치요가">
+        <div class="booking-body">
+<div class="text-area">
+            <h3 class="booking-name montserrat"><b>비치요가</b> (Surfing)</h3>
+          <p class="booking-text">
+            <b>바다를 배경으로 힐링 요가 수련</b><br>
+            일상에서 지친 에너지를 충전해보세요.
+          </p>
+</div>
+          <a href="#!" class="reserve-btn">지금 예약</a>
+        </div>
+      </article>
+    </div>
+
+    <!-- 인디케이터 -->
+    <div class="booking-dots">
+      <span class="booking-dot"></span>
+      <span class="booking-dot is-active"></span>
+      <span class="booking-dot"></span>
+    </div>
+  </div>
+</section>
+
+    <section class="main5 promo-hero">
+  <div class="container promo-wrap">
+    <div class="promo-head">
+      <img class="promo-logo" src="./img/logo 2.svg" alt="珊瑚珈琲 로고">
+      <div class="promo-title">
+        <p class="promo-line montserrat promo-line-light">
+          산호빛 바다에서 즐기는 특별한 여름,
+        </p>
+        <p class="promo-line montserrat promo-line-bold">
+          서핑·스노클링 예약하고, 커피 쿠폰 받자!
+        </p>
+      </div>
+    </div>
+
+    <div class="promo-video" id="promoVideoBox">
+      <video id="promoVideo" width="1200" height="600" preload="metadata" poster="./img/freefick.mp4">
+        <source src="./img/freefick.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<section class="main6 contact">
+  <div class="container contact-wrap">
+    <h2 class="montserrat contact-title">문의</h2>
+
+    <div class="contact-copy montserrat">
+      <p>저희는 여러분의 목소리를 소중히 생각합니다.</p>
+      <p>궁금한 점, 제안하고 싶은 아이디어, 혹은 작은 피드백까지 언제든 편히 남겨주세요.<br>
+         더 나은 경험을 위해 항상 귀 기울이겠습니다.</p>
+    </div>
+
+    <a href="#contact-form" class="brand-btn btn-dark">문의하기</a>
+
+    <div class="contact-support">
+      <span class="support-label montserrat">지원</span>
+      <div class="support-actions">
+        <a href="#faq" class="brand-btn btn-chip">FAQ</a>
+        <a href="#sns" class="brand-btn btn-chip">SNS</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="main7 footer">
+  <div class="footer-contents">
+      <div class="container footer-grid">
+    <div class="footer-brand">
+      <img src="./img/logo 2.svg" width="217" height="251" alt="珊瑚珈琲 로고">
+    </div>
+    <div class="footer-contact">
+      <p class="montserrat footer-head">CEO</p>
+      <p class="montserrat footer-item">송지선</p>
+
+      <p class="montserrat footer-head mt-16">Email</p>
+      <p class="montserrat footer-item">coral_coffee@gmail.com</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <p class="montserrat footer-head">Community</p>
+        <ul class="footer-list">
+          <li><a class="montserrat footer-item" href="#!">Blog</a></li>
+          <li><a class="montserrat footer-item" href="#!">SNS Gallery</a></li>
+          <li><a class="montserrat footer-item" href="#!">Event Review</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="montserrat footer-head">Social</p>
+        <ul class="footer-list">
+          <li><a class="montserrat footer-item" href="#!">Instagram</a></li>
+          <li><a class="montserrat footer-item" href="#!">X</a></li>
+          <li><a class="montserrat footer-item" href="#!">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-copy">
+    <small class="montserrat">© 2025 Coral Coffee. All Rights Reserved</small>
+  </div>
+  </div>
+</footer>
+
+ <script>
+  document.addEventListener('DOMContentLoaded', function () {
+    const box = document.getElementById('promoVideoBox');
+    const video = document.getElementById('promoVideo');
+    if (!box || !video) return;
+
+    box.addEventListener('click', () => {
+      if (video.paused) video.play();
+      else video.pause();
+    });
+  });
+</script>
 </body>
 </html>
